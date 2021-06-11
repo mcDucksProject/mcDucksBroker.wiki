@@ -1,5 +1,3 @@
-# Klinger Strategy
-
 Comandos para ejecutar backtesting y generar gráficos de velas
 
 ## Descargar la data para poder ejecutar los tests
